@@ -9,7 +9,7 @@
     "component": "./NextBootWidget.qml",
     "icon": "restart_alt",
     "settings": "./NextBootSettings.qml",
-    "requires_dms": ">=0.1.0",
+    "requires_dms": ">=2.0.0",
     "requires": ["efibootmgr", "sudo"],
     "permissions": ["settings_read", "settings_write"]
 }
