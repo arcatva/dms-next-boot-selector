@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -170,7 +171,7 @@ PluginComponent {
             implicitWidth: hIcon.width
             implicitHeight: hIcon.height
 
-            DankIcon {
+            DIcon {
                 id: hIcon
                 anchors.centerIn: parent
                 name: "restart_alt"
@@ -185,7 +186,7 @@ PluginComponent {
             implicitWidth: vIcon.width
             implicitHeight: vIcon.height
 
-            DankIcon {
+            DIcon {
                 id: vIcon
                 anchors.centerIn: parent
                 name: "restart_alt"
@@ -252,7 +253,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "clear"
                             size: Theme.fontSizeMedium
                             color: Theme.surfaceText
@@ -267,7 +268,7 @@ PluginComponent {
                         }
                     }
 
-                    DankRipple {
+                    DRipple {
                         id: ccClearRipple
                         cornerRadius: parent.radius
                     }
@@ -295,7 +296,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "restart_alt"
                             size: Theme.fontSizeMedium
                             color: Theme.surfaceText
@@ -310,7 +311,7 @@ PluginComponent {
                         }
                     }
 
-                    DankRipple {
+                    DRipple {
                         id: ccRebootRipple
                         cornerRadius: parent.radius
                     }
@@ -338,7 +339,7 @@ PluginComponent {
                 color: Qt.rgba(Theme.outline.r, Theme.outline.g, Theme.outline.b, 0.12)
             }
 
-            DankFlickable {
+            DFlickable {
                 id: ccScroll
                 anchors.top: ccHeader.bottom
                 anchors.bottom: ccDivider.top
@@ -378,7 +379,7 @@ PluginComponent {
                                 spacing: Theme.spacingM
                                 width: parent.width - Theme.spacingM * 2
 
-                                DankIcon {
+                                DIcon {
                                     anchors.verticalCenter: parent.verticalCenter
                                     name: ccRow.isNext ? "radio_button_checked" : "radio_button_unchecked"
                                     size: Theme.iconSize
@@ -410,7 +411,7 @@ PluginComponent {
                                 }
                             }
 
-                            DankRipple {
+                            DRipple {
                                 id: ccRowRipple
                                 cornerRadius: parent.radius
                             }
@@ -465,7 +466,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "clear"
                                 size: Theme.fontSizeMedium
                                 color: Theme.surfaceText
@@ -480,7 +481,7 @@ PluginComponent {
                             }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: popoutClearRipple
                             cornerRadius: parent.radius
                         }
@@ -511,7 +512,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "restart_alt"
                                 size: Theme.fontSizeMedium
                                 color: Theme.surfaceText
@@ -526,7 +527,7 @@ PluginComponent {
                             }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: popoutRebootRipple
                             cornerRadius: parent.radius
                         }
@@ -552,7 +553,7 @@ PluginComponent {
                     color: Qt.rgba(Theme.outline.r, Theme.outline.g, Theme.outline.b, 0.12)
                 }
 
-                DankFlickable {
+                DFlickable {
                     id: popoutScroll
                     anchors.top: parent.top
                     anchors.bottom: popoutDivider.top
@@ -589,7 +590,7 @@ PluginComponent {
                                     spacing: Theme.spacingM
                                     width: parent.width - Theme.spacingM * 2
 
-                                    DankIcon {
+                                    DIcon {
                                         anchors.verticalCenter: parent.verticalCenter
                                         name: entryRect.isNext ? "radio_button_checked" : "radio_button_unchecked"
                                         size: Theme.iconSize
@@ -622,7 +623,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankRipple {
+                                DRipple {
                                     id: popoutRowRipple
                                     cornerRadius: parent.radius
                                 }
